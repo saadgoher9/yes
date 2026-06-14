@@ -7,8 +7,8 @@ const kalam = Kalam({
 });
 
 export const metadata = {
-  title: "Happy Birthday Ammi! 🌸",
-  description: "A heartfelt birthday wish for the most amazing mother in the world!",
+  title: "Happy Birthday Sheikh! 🌸",
+  description: "A heartfelt birthday wish for the amazing brother in the world!",
 };
 
 export default function RootLayout({ children }) {
